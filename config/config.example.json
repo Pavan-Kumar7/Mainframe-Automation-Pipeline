@@ -1,0 +1,6 @@
+{
+  "jcl_target": "YOURID.JCL(HELLO)",
+  "spool_dir": "artifacts/spool",
+  "timeout_seconds": 600,
+  "poll_interval_seconds": 10
+}
