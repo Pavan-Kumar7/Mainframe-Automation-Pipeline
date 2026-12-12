@@ -48,11 +48,8 @@ def validate_jcl(path: Path) -> None:
 
 
 def build_zowe_command(args: list[str]) -> list[str]:
-    profile = os.getenv("ZOWE_PROFILE")
-    command = ["zowe", *args]
-    if profile:
-        command.extend(["-- zos-profile", profile])
-    return command
+    # Use the active/default profile configured in the user's Zowe CLI config.
+    return ["zowe", *args]
 
 
 def run_command(args: list[str], *, dry_run: bool = False) -> str:
