@@ -23,7 +23,7 @@ Install Zowe CLI according to the official Zowe documentation. Configure authent
 ## Quick start
 1. Copy `config/config.example.json` to `config/config.json`.
 2. Update the target JCL data set and member for your environment.
-3. Set `ZOWE_PROFILE` if your CLI configuration uses a named profile.
+3. Configure the intended Zowe CLI profile as the active/default profile using your site's approved authentication process.
 4. Run:
 
 ```bash
@@ -40,7 +40,6 @@ python -m pipeline --config config/config.json --jcl samples/HELLO.jcl --dry-run
 See `config/config.example.json`. The key `jcl_target` must be a fully qualified PDS or PDSE member, for example `USERID.JCL(HELLO)`. The `spool_dir` is a local output directory.
 
 Environment variables:
-- `ZOWE_PROFILE`: optional named Zowe CLI profile
 - `PIPELINE_TIMEOUT_SECONDS`: optional job polling timeout
 - `PIPELINE_POLL_INTERVAL_SECONDS`: optional polling interval
 
